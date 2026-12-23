@@ -112,6 +112,7 @@ jobs:
           echo "NOW=$NOW" >> $env:GITHUB_ENV
 
       - name: Create a Release
+        if: github.repository != 'legoliamneeson/renodx'
         uses: "marvinpinto/action-automatic-releases@latest"
         with:
           repo_token: "${{ secrets.GITHUB_TOKEN }}"
